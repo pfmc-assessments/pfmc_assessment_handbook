@@ -5,7 +5,7 @@
 Below is a list of key contacts. It is not comprehensive, but someone on this list can probably help you find who you are looking for.
 
 | Name | Affiliation | Role | Email |
-|-----------------|-----------------|-------------------|-------------------|
+|------------------|------------------|------------------|------------------|
 | Ali Whitman | ODFW | OR data steward | [alison.d.whitman\@odfw.oregon.gov](mailto:alison.d.whitman@odfw.oregon.gov){.email} |
 | Theresa Tsou | WDFW | WA data steward, SSC | [Tien-Shui.Tsou\@dfw.wa.gov](mailto:Tien-Shui.Tsou@dfw.wa.gov){.email} |
 | Fabio Caltabellotta | WDFW | WA data steward | [fabio.priorcaltabellotta\@dfw.wa.gov](mailto:fabio.priorcaltabellotta@dfw.wa.gov){.email} |
@@ -72,7 +72,8 @@ As of the 2027 cycle, Brian Langseth has developed a new R package [{recfintools
 
 ### Research catch
 
-This is not automatically included in any of the other data sources. Gretchen Hanshew ([Gretchen.Hanshew\@noaa.gov](mailto:Gretchen.Hanshew@noaa.gov)) has been the source in the past. Talk to John Wallace and ~~Ian Taylor~~ about complexities regarding PacFIN records of landings from research catch.
+Research catch is a category in both the GEMM and PacFIN databases. It includes catch from surveys as well as other research projects, including those conducted on commercial fishing boats under Exempted Fishing Permits. Research catch in PacFIN is incomplete because most of the survey catch and some other sources are not landed. Assessment authors should compare the amount of research catch in PacFIN to the estimates from GEMM to see if any amount missing from PacFIN represents a significant contribution to mortality relative to other sources. Research catch has been explicitly considered for a small subset of our assessments, including Pacific Hake (though not survey catch), Aurora Rockfish (2013), Canary rockfish (2023), and California Quillback (2025). Exploration of research catch for the 2027 lingcod assessment is discussed in [lingcod issue #226](https://github.com/pfmc-assessments/lingcod/issues/226) (and implemented via [this R script](https://github.com/pfmc-assessments/lingcod/blob/main/Rscripts/data_research_catch.R)). The conclusion from the lingcod work was that GEMM was the most complete source of information. Using the GEMM research catch as an assessment input requires (a) removing the research catch from any PacFIN total to avoid duplication and (b) making assumptions about which fleet(s) the research catch should be applied to in the model.
+
 
 ### Foreign landings
 
